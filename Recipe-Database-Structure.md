@@ -1,0 +1,25 @@
+File: **replicator_recipes.db**
+
+***
+
+Table _**notes**_:
+
+This contains the notes.
+
+
+* `id (int)`: autoincremented id
+* `title (text)`: text shown in the notes list
+* `text (text)`: content of the note
+
+***
+
+Table _**recipes**_:
+
+* `id (int)`: autoincremented id
+* `title (text)`: the title of the recipe
+* `ingredients (text)`: the ingredients of the recipe, seperated by newlines
+* `text (text)`: the actual recipe text
+* `thumbnail (blob)`: thumbnail image for the search list
+* `image (blob)`:  image shown when opened recipe
+* `selected (int)`: if 1 shown in the marked recipes list, default 0
+
