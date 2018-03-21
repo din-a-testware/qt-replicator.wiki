@@ -19,7 +19,7 @@ Table _**recipes**_:
 * `title (text)`: the title of the recipe
 * `ingredients (text)`: the ingredients of the recipe, seperated by newlines
 * `text (text)`: the actual recipe text
-* `thumbnail (blob)`: thumbnail image for the search list
-* `image (blob)`:  image shown when opened recipe
+* `thumbnail (text)`: thumbnail image for the search list, base64 data
+* `image (text)`:  image shown when opened recipe, base64 data
 * `selected (int)`: if 1 shown in the marked recipes list, default 0
 
